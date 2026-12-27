@@ -40,7 +40,7 @@
     .service-heading{display:flex;justify-content:space-between;align-items:end;margin:18px 2px 16px}
     .service-heading h2{font-family:Georgia,"Times New Roman",serif;font-size:28px;margin:0}
     .service-heading span{color:var(--muted);font-size:13px}
-    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
     .service-card{position:relative;border:1px solid var(--line);border-radius:22px;background:var(--paper);min-height:210px;padding:18px;text-align:left;color:var(--ink);overflow:hidden;transition:.2s ease;text-decoration:none}
     .service-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(39,59,53,.08)}
     .service-card.active{background:var(--mint)}
@@ -48,7 +48,6 @@
     .service-card .icon{width:46px;height:46px;border-radius:16px;display:grid;place-items:center;background:var(--yellow);font-size:22px;margin-bottom:24px}
     .service-card:nth-child(2) .icon{background:var(--pink)}
     .service-card:nth-child(3) .icon{background:#d5dfef}
-    .service-card:nth-child(4) .icon{background:#dfd9ef}
     .service-card strong{display:block;font-family:Georgia,"Times New Roman",serif;font-size:19px;letter-spacing:.08em}
     .service-card .local-name{display:block;font-size:14px;line-height:1.45;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
     .status{display:inline-block;margin-top:12px;border-radius:999px;padding:4px 8px;background:#fff;font-size:11px;font-weight:800;color:var(--accent);border:1px solid var(--line)}
@@ -134,9 +133,6 @@
         <button class="service-card active" type="button" data-panel="visa">
           <span class="icon" aria-hidden="true">◇</span><strong>VISA</strong><span class="local-name" id="visaName">일반 비자 정보 안내</span><span class="status" id="visaStatus">비자 정보 보기</span>
         </button>
-        <button class="service-card upcoming" type="button" data-panel="travel">
-          <span class="icon" aria-hidden="true">⌖</span><strong>TRAVEL</strong><span class="local-name" id="travelName">관광 안내 / 旅游指南</span><span class="status" id="travelStatus">준비 중</span>
-        </button>
       </section>
 
       <section class="hero">
@@ -162,7 +158,6 @@
 
       <section class="panel" id="stayPanel"><h2>STAY</h2><p class="panel-intro" id="stayIntro">숙박 예약 연동은 아직 준비 중입니다. 현재는 실제 예약 또는 예약 가능 숙소로 안내되지 않습니다.</p></section>
       <section class="panel" id="visaPanel"><h2>VISA</h2><p class="panel-intro" id="visaIntro">대한민국 일반 비자 유형과 준비 사항을 확인할 수 있는 안내 서비스입니다.</p></section>
-      <section class="panel" id="travelPanel"><h2>TRAVEL</h2><p class="panel-intro" id="travelIntro">관광 안내 서비스는 아직 준비 중입니다.</p></section>
 
       <section class="panel visible" id="beautyPanel">
         <h2 id="beautyTitle">의료 뷰티 상담 안내</h2>
@@ -202,9 +197,9 @@
   </div>
   <script>
     const copy={
-      ko:{eyebrow:'여행을 위한 안내',title:'서울 여행을<br>다정하게 준비하세요',hero:'숙박, 뷰티, 비자와 관광 정보를 한눈에 살펴보는 진스테이의 외국인 종합 안내 플랫폼입니다.',heading:'진스테이 서비스',sub:'외국인 여행 준비를 위한 안내',services:{stay:'숙박 예약 안내',beauty:'의료관광 안내',visa:'일반 비자 정보 안내',travel:'관광 안내'},statuses:{stay:'숙소 둘러보기',beauty:'안내 가능',visa:'비자 정보 보기',travel:'준비 중'},stay:'진스테이에서 운영 중인 숙소를 둘러보세요.',visa:'대한민국 일반 비자 유형과 준비 사항을 확인할 수 있는 안내 서비스입니다.',travel:'관광 안내 서비스는 아직 준비 중입니다.',beauty:'의료 뷰티 상담 안내',bintro:'프로젝트를 살펴보고 문의 내용을 미리 준비할 수 있는 일반 안내 페이지입니다. 이곳에서 의료 상담이나 예약이 직접 이루어지지는 않습니다.',notice:'⚕️ 일반 상담 안내입니다. 적합성, 위험 및 비용은 자격을 갖춘 의료진과 직접 확인하세요.',photo:'전후 사진',photocopy:'확인된 전후 사진은 준비 중입니다.',price:'가격 안내',pricecopy:'확인된 가격은 준비 중입니다. 실제 비용은 의료기관 상담 후 확인하세요.',open:'문의 내용 준비하기',choice:'관심 시술',message:'문의 내용',placeholder:'궁금한 점이나 희망 일정을 작성하세요.',copyBtn:'문의 내용 복사',copied:'복사되었습니다.',privacy:'여권번호, 건강기록 등 민감한 개인정보는 입력하지 마세요.',bottom:'본 페이지는 일반적인 상담 안내이며 의료 적합성·위험·비용은 의료진과 직접 상담 후 결정하세요.',coming:'준비 중',treatments:['쁘띠시술','치아미백','눈·코 성형'],prefix:'진스테이 문의'},
-      en:{eyebrow:'FOR YOUR JOURNEY',title:'Your Cozy Guesthouse in Seoul',hero:'Enjoy a comfortable stay near Yeomchang Station with easy self check-in and convenient access to Hongdae, Yeouido and Gangnam.',heading:'JIN STAY Services',sub:'Guidance for international travel preparation',services:{stay:'Accommodation',beauty:'Medical tourism',visa:'General visa information',travel:'Travel guide'},statuses:{stay:'Explore Our Stay',beauty:'Guidance available',visa:'View visa information',travel:'Coming soon'},stay:'Stay at JIN STAY and review current accommodation details directly before booking.',visa:'General information to help you review Korean visa types and preparation requirements.',travel:'The travel guide service is coming soon.',beauty:'Medical Beauty Guidance',bintro:'A general information page where you can review treatments and draft an enquiry. It does not provide or book medical consultations directly.',notice:'⚕️ General guidance only. Confirm suitability, risks and costs directly with a qualified medical professional.',photo:'Before & after',photocopy:'Verified before-and-after photos are not yet available.',price:'Pricing',pricecopy:'Verified prices are not yet available. Confirm actual costs with the clinic.',open:'Prepare an enquiry',choice:'Treatment',message:'Your message',placeholder:'Enter your questions or preferred dates.',copyBtn:'Copy enquiry',copied:'Copied.',privacy:'Please do not enter passport numbers, medical records or other sensitive personal information.',bottom:'This page provides general guidance only. Suitability, risks and costs should be decided with a medical professional.',coming:'Coming soon',treatments:['Aesthetic treatments','Teeth whitening','Eye & nose surgery'],prefix:'JIN STAY enquiry'},
-      zh:{eyebrow:'为您的旅程提供指引',title:'细心准备您的<br>首尔之旅',hero:'JIN STAY 面向外国游客的住宿、医美、签证与旅游综合信息平台。',heading:'JIN STAY 服务',sub:'为国际旅行提供指引',services:{stay:'住宿预订指南',beauty:'医疗旅游指南',visa:'一般签证信息指南',travel:'旅游指南'},statuses:{stay:'探索我们的住宿',beauty:'可查看指引',visa:'查看签证信息',travel:'准备中'},stay:'探索 JIN STAY 目前运营的住宿。',visa:'用于了解韩国签证类型及准备事项的一般信息服务。',travel:'旅游指南服务仍在准备中。',beauty:'医疗美容咨询指引',bintro:'您可以在此查看项目并准备咨询内容。本页面不直接提供或预约医疗咨询。',notice:'⚕️仅提供一般指引。适宜性、风险及费用请直接向有资质的医疗人员确认。',photo:'术前术后照片',photocopy:'经核实的术前术后照片暂未提供。',price:'价格参考',pricecopy:'经核实的价格暂未提供，实际费用请向医疗机构确认。',open:'准备咨询内容',choice:'感兴趣的项目',message:'咨询内容',placeholder:'请输入您的问题或希望预约的日期。',copyBtn:'复制咨询内容',copied:'已复制。',privacy:'请勿输入护照号码、医疗记录等敏感个人信息。',bottom:'本页面仅提供一般咨询指引。适宜性、风险及费用应与医疗人员直接确认。',coming:'准备中',treatments:['微整形','牙齿美白','眼鼻整形'],prefix:'JIN STAY咨询'}
+      ko:{eyebrow:'여행을 위한 안내',title:'서울 여행을<br>다정하게 준비하세요',hero:'숙박, 뷰티, 비자와 관광 정보를 한눈에 살펴보는 진스테이의 외국인 종합 안내 플랫폼입니다.',heading:'진스테이 서비스',sub:'외국인 여행 준비를 위한 안내',services:{stay:'숙박 예약 안내',beauty:'의료관광 안내',visa:'일반 비자 정보 안내', },statuses:{stay:'숙소 둘러보기',beauty:'안내 가능',visa:'비자 정보 보기', },stay:'진스테이에서 운영 중인 숙소를 둘러보세요.',visa:'대한민국 일반 비자 유형과 준비 사항을 확인할 수 있는 안내 서비스입니다.',beauty:'의료 뷰티 상담 안내',bintro:'프로젝트를 살펴보고 문의 내용을 미리 준비할 수 있는 일반 안내 페이지입니다. 이곳에서 의료 상담이나 예약이 직접 이루어지지는 않습니다.',notice:'⚕️ 일반 상담 안내입니다. 적합성, 위험 및 비용은 자격을 갖춘 의료진과 직접 확인하세요.',photo:'전후 사진',photocopy:'확인된 전후 사진은 준비 중입니다.',price:'가격 안내',pricecopy:'확인된 가격은 준비 중입니다. 실제 비용은 의료기관 상담 후 확인하세요.',open:'문의 내용 준비하기',choice:'관심 시술',message:'문의 내용',placeholder:'궁금한 점이나 희망 일정을 작성하세요.',copyBtn:'문의 내용 복사',copied:'복사되었습니다.',privacy:'여권번호, 건강기록 등 민감한 개인정보는 입력하지 마세요.',bottom:'본 페이지는 일반적인 상담 안내이며 의료 적합성·위험·비용은 의료진과 직접 상담 후 결정하세요.',coming:'준비 중',treatments:['쁘띠시술','치아미백','눈·코 성형'],prefix:'진스테이 문의'},
+      en:{eyebrow:'FOR YOUR JOURNEY',title:'Your Cozy Guesthouse in Seoul',hero:'Enjoy a comfortable stay near Yeomchang Station with easy self check-in and convenient access to Hongdae, Yeouido and Gangnam.',heading:'JIN STAY Services',sub:'Guidance for international travel preparation',services:{stay:'Accommodation',beauty:'Medical tourism',visa:'General visa information', },statuses:{stay:'Explore Our Stay',beauty:'Guidance available',visa:'View visa information', },stay:'Stay at JIN STAY and review current accommodation details directly before booking.',visa:'General information to help you review Korean visa types and preparation requirements.',beauty:'Medical Beauty Guidance',bintro:'A general information page where you can review treatments and draft an enquiry. It does not provide or book medical consultations directly.',notice:'⚕️ General guidance only. Confirm suitability, risks and costs directly with a qualified medical professional.',photo:'Before & after',photocopy:'Verified before-and-after photos are not yet available.',price:'Pricing',pricecopy:'Verified prices are not yet available. Confirm actual costs with the clinic.',open:'Prepare an enquiry',choice:'Treatment',message:'Your message',placeholder:'Enter your questions or preferred dates.',copyBtn:'Copy enquiry',copied:'Copied.',privacy:'Please do not enter passport numbers, medical records or other sensitive personal information.',bottom:'This page provides general guidance only. Suitability, risks and costs should be decided with a medical professional.',coming:'Coming soon',treatments:['Aesthetic treatments','Teeth whitening','Eye & nose surgery'],prefix:'JIN STAY enquiry'},
+      zh:{eyebrow:'为您的旅程提供指引',title:'细心准备您的<br>首尔之旅',hero:'JIN STAY 面向外国游客的住宿、医美、签证与旅游综合信息平台。',heading:'JIN STAY 服务',sub:'为国际旅行提供指引',services:{stay:'住宿预订指南',beauty:'医疗旅游指南',visa:'一般签证信息指南', },statuses:{stay:'探索我们的住宿',beauty:'可查看指引',visa:'查看签证信息', },stay:'探索 JIN STAY 目前运营的住宿。',visa:'用于了解韩国签证类型及准备事项的一般信息服务。',beauty:'医疗美容咨询指引',bintro:'您可以在此查看项目并准备咨询内容。本页面不直接提供或预约医疗咨询。',notice:'⚕️仅提供一般指引。适宜性、风险及费用请直接向有资质的医疗人员确认。',photo:'术前术后照片',photocopy:'经核实的术前术后照片暂未提供。',price:'价格参考',pricecopy:'经核实的价格暂未提供，实际费用请向医疗机构确认。',open:'准备咨询内容',choice:'感兴趣的项目',message:'咨询内容',placeholder:'请输入您的问题或希望预约的日期。',copyBtn:'复制咨询内容',copied:'已复制。',privacy:'请勿输入护照号码、医疗记录等敏感个人信息。',bottom:'本页面仅提供一般咨询指引。适宜性、风险及费用应与医疗人员直接确认。',coming:'准备中',treatments:['微整形','牙齿美白','眼鼻整形'],prefix:'JIN STAY咨询'}
     };
     const languageKey='jinstay-language';
     const savedLanguage=localStorage.getItem(languageKey);
@@ -214,9 +209,9 @@
       const d=copy[lang];
       document.documentElement.lang=lang==='zh'?'zh-Hans':lang;
       $('eyebrow').textContent=d.eyebrow;$('heroTitle').innerHTML=d.title;$('heroCopy').textContent=d.hero;$('serviceHeading').textContent=d.heading;$('serviceSubheading').textContent=d.sub;
-      $('stayIntro').textContent=d.stay;$('visaIntro').textContent=d.visa;$('travelIntro').textContent=d.travel;$('beautyTitle').textContent=d.beauty;$('beautyIntro').textContent=d.bintro;$('medicalNotice').textContent=d.notice;$('photoHeading').textContent=d.photo;$('photoCopy').textContent=d.photocopy;$('priceHeading').textContent=d.price;$('priceCopy').textContent=d.pricecopy;$('openInquiry').textContent=d.open;$('choiceLabel').textContent=d.choice;$('messageLabel').textContent=d.message;$('message').placeholder=d.placeholder;$('copy').textContent=d.copyBtn;$('privacy').textContent=d.privacy;$('notice').textContent=d.bottom;
-      $('stayName').textContent=d.services.stay;$('beautyName').textContent=d.services.beauty;$('visaName').textContent=d.services.visa;$('travelName').textContent=d.services.travel;
-      $('stayStatus').textContent=d.statuses.stay;$('beautyStatus').textContent=d.statuses.beauty;$('visaStatus').textContent=d.statuses.visa;$('travelStatus').textContent=d.statuses.travel;
+      $('stayIntro').textContent=d.stay;$('visaIntro').textContent=d.visa;$('beautyTitle').textContent=d.beauty;$('beautyIntro').textContent=d.bintro;$('medicalNotice').textContent=d.notice;$('photoHeading').textContent=d.photo;$('photoCopy').textContent=d.photocopy;$('priceHeading').textContent=d.price;$('priceCopy').textContent=d.pricecopy;$('openInquiry').textContent=d.open;$('choiceLabel').textContent=d.choice;$('messageLabel').textContent=d.message;$('message').placeholder=d.placeholder;$('copy').textContent=d.copyBtn;$('privacy').textContent=d.privacy;$('notice').textContent=d.bottom;
+      $('stayName').textContent=d.services.stay;$('beautyName').textContent=d.services.beauty;$('visaName').textContent=d.services.visa;
+      $('stayStatus').textContent=d.statuses.stay;$('beautyStatus').textContent=d.statuses.beauty;$('visaStatus').textContent=d.statuses.visa;
       document.querySelectorAll('[data-lang]').forEach(b=>{const active=b.dataset.lang===lang;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
       renderTabs();
       const metas={
@@ -243,7 +238,7 @@
     window.addEventListener('storage',event=>{if(event.key===languageKey&&['ko','en','zh'].includes(event.newValue)){lang=event.newValue;render()}});
     document.querySelectorAll('[data-panel]').forEach(b=>b.onclick=()=>{
       const target=b.dataset.panel;
-      for(const id of ['stay','visa','travel'])$(id+'Panel').classList.remove('visible');
+      for(const id of ['stay','visa'])$(id+'Panel').classList.remove('visible');
       if(target==='beauty'){
         $('beautyPanel').classList.add('visible');
         $('beautyPanel').scrollIntoView({behavior:'smooth',block:'start'});
@@ -255,8 +250,8 @@
     });
     function openFromHash(){
       const target=location.hash.slice(1);
-      if(!['beautyPanel','visaPanel','travelPanel'].includes(target)) return;
-      for(const id of ['stay','visa','travel'])$(id+'Panel').classList.remove('visible');
+      if(!['beautyPanel','visaPanel'].includes(target)) return;
+      for(const id of ['stay','visa'])$(id+'Panel').classList.remove('visible');
       $('beautyPanel').classList.remove('visible');
       if(target==='beautyPanel') $('beautyPanel').classList.add('visible');
       else $(target.replace('Panel','')+'Panel').classList.add('visible');
