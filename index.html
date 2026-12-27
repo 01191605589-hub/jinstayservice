@@ -27,11 +27,11 @@
     .lang{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px}
     .lang button{border:0;background:transparent;border-radius:999px;padding:7px 10px;color:var(--muted);font-size:13px}
     .lang button.active{background:var(--ink);color:white}
-    .hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:28px;padding:54px 0 38px}
+    .hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:28px;padding:24px 0 22px}
     .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:800}
     .eyebrow:before{content:"";width:26px;height:1px;background:var(--accent)}
     h1,h2,h3{line-height:1.18}
-    h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,6vw,68px);letter-spacing:-.03em;margin:16px 0 18px;max-width:650px}
+    h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(34px,5vw,52px);letter-spacing:-.03em;margin:10px 0 12px;max-width:650px}
     .hero p{font-size:17px;color:var(--muted);max-width:570px}
     .hero-art{position:relative;min-height:270px;border-radius:42% 42% 28px 28px;background:linear-gradient(155deg,var(--sage),#eef1df);overflow:hidden}
     .hero-art svg{width:100%;height:270px}
@@ -41,7 +41,7 @@
     .service-heading h2{font-family:Georgia,"Times New Roman",serif;font-size:28px;margin:0}
     .service-heading span{color:var(--muted);font-size:13px}
     .services{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-    .service-card{position:relative;border:1px solid var(--line);border-radius:22px;background:var(--paper);min-height:210px;padding:18px;text-align:left;color:var(--ink);overflow:hidden;transition:.2s ease}
+    .service-card{position:relative;border:1px solid var(--line);border-radius:22px;background:var(--paper);min-height:210px;padding:18px;text-align:left;color:var(--ink);overflow:hidden;transition:.2s ease;text-decoration:none}
     .service-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(39,59,53,.08)}
     .service-card.active{background:var(--mint)}
     .service-card.upcoming{background:#faf9f5}
@@ -85,10 +85,10 @@
     [hidden]{display:none!important}
     @media(max-width:800px){
       .shell{padding:18px 16px 36px}
-      .hero{grid-template-columns:1fr;padding:38px 0 28px}
+      .hero{grid-template-columns:1fr;padding:14px 0 12px}
       .hero-art{min-height:210px}
       .hero-art svg{height:210px}
-      h1{font-size:43px}
+      h1{font-size:34px}
       .services{grid-template-columns:repeat(2,1fr)}
       .treatment-detail{grid-template-columns:1fr}
       .form-grid{grid-template-columns:1fr}
@@ -98,7 +98,7 @@
       .brand{font-size:15px}
       .lang button{padding:6px 8px}
       .hero{gap:18px}
-      h1{font-size:38px}
+      h1{font-size:32px}
       .services{gap:8px}
       .service-card{min-height:190px;padding:14px}
       .service-heading span{display:none}
@@ -114,12 +114,31 @@
     <header>
       <a class="brand" href="/">JIN STAY</a>
       <nav class="lang" aria-label="Language">
-        <button type="button" data-lang="ko" class="active" aria-pressed="true">한국어</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
         <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+        <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
       </nav>
     </header>
     <main>
+      <div class="service-heading">
+        <h2 id="serviceHeading">진스테이 서비스</h2>
+        <span id="serviceSubheading">외국인 여행 준비를 위한 안내</span>
+      </div>
+      <section class="services" aria-label="Services">
+        <a class="service-card active" href="stay.html">
+          <span class="icon" aria-hidden="true">⌂</span><strong>STAY</strong><span class="local-name" id="stayName">숙박 예약 안내</span><span class="status" id="stayStatus">숙소 둘러보기</span>
+        </a>
+        <button class="service-card active" type="button" data-panel="beauty">
+          <span class="icon" aria-hidden="true">✿</span><strong>BEAUTY</strong><span class="local-name" id="beautyName">의료관광 / 医美旅游</span><span class="status" id="beautyStatus">안내 가능</span>
+        </button>
+        <button class="service-card active" type="button" data-panel="visa">
+          <span class="icon" aria-hidden="true">◇</span><strong>VISA</strong><span class="local-name" id="visaName">일반 비자 정보 안내</span><span class="status" id="visaStatus">비자 정보 보기</span>
+        </button>
+        <button class="service-card upcoming" type="button" data-panel="travel">
+          <span class="icon" aria-hidden="true">⌖</span><strong>TRAVEL</strong><span class="local-name" id="travelName">관광 안내 / 旅游指南</span><span class="status" id="travelStatus">준비 중</span>
+        </button>
+      </section>
+
       <section class="hero">
         <div>
           <span class="eyebrow" id="eyebrow">FOR YOUR JOURNEY</span>
@@ -134,34 +153,11 @@
             <path d="M55 230c65-78 105-47 158-101 46-47 80-31 116-2 33 26 60 16 116 103Z" fill="#c7d7c4"/>
             <path d="M0 224c72-28 129-11 190 0 67 12 127-19 310-2v48H0Z" fill="#fbf8ef"/>
             <g fill="#fffef8" stroke="#496b60" stroke-width="3">
-              <rect x="175" y="121" width="150" height="104" rx="18"/>
-              <path d="M175 121 250 79l75 42Z"/>
-              <rect x="235" y="169" width="38" height="56" rx="6"/>
-              <rect x="194" y="153" width="29" height="30" rx="5"/>
-              <rect x="277" y="153" width="29" height="30" rx="5"/>
+              <rect x="175" y="121" width="150" height="104" rx="18"/><path d="M175 121 250 79l75 42Z"/><rect x="235" y="169" width="38" height="56" rx="6"/><rect x="194" y="153" width="29" height="30" rx="5"/><rect x="277" y="153" width="29" height="30" rx="5"/>
             </g>
             <g fill="#496b60"><circle cx="114" cy="203" r="5"/><circle cx="390" cy="191" r="5"/><path d="M100 210c10-19 20-19 30 0Z"/><path d="M376 198c10-19 20-19 30 0Z"/></g>
           </svg>
         </div>
-      </section>
-
-      <div class="service-heading">
-        <h2 id="serviceHeading">진스테이 서비스</h2>
-        <span id="serviceSubheading">외국인 여행 준비를 위한 안내</span>
-      </div>
-      <section class="services" aria-label="Services">
-        <button class="service-card active" type="button" data-panel="stay">
-          <span class="icon" aria-hidden="true">⌂</span><strong>STAY</strong><span class="local-name" id="stayName">숙박 예약 안내</span><span class="status" id="stayStatus">숙소 둘러보기</span>
-        </button>
-        <button class="service-card active" type="button" data-panel="beauty">
-          <span class="icon" aria-hidden="true">✿</span><strong>BEAUTY</strong><span class="local-name" id="beautyName">의료관광 / 医美旅游</span><span class="status" id="beautyStatus">안내 가능</span>
-        </button>
-        <button class="service-card active" type="button" data-panel="visa">
-          <span class="icon" aria-hidden="true">◇</span><strong>VISA</strong><span class="local-name" id="visaName">일반 비자 정보 안내</span><span class="status" id="visaStatus">비자 정보 보기</span>
-        </button>
-        <button class="service-card upcoming" type="button" data-panel="travel">
-          <span class="icon" aria-hidden="true">⌖</span><strong>TRAVEL</strong><span class="local-name" id="travelName">관광 안내 / 旅游指南</span><span class="status" id="travelStatus">준비 중</span>
-        </button>
       </section>
 
       <section class="panel" id="stayPanel"><h2>STAY</h2><p class="panel-intro" id="stayIntro">숙박 예약 연동은 아직 준비 중입니다. 현재는 실제 예약 또는 예약 가능 숙소로 안내되지 않습니다.</p></section>
@@ -210,7 +206,9 @@
       en:{eyebrow:'FOR YOUR JOURNEY',title:'Your Cozy Guesthouse in Seoul',hero:'Enjoy a comfortable stay near Yeomchang Station with easy self check-in and convenient access to Hongdae, Yeouido and Gangnam.',heading:'JIN STAY Services',sub:'Guidance for international travel preparation',services:{stay:'Accommodation',beauty:'Medical tourism',visa:'General visa information',travel:'Travel guide'},statuses:{stay:'Explore Our Stay',beauty:'Guidance available',visa:'View visa information',travel:'Coming soon'},stay:'Stay at JIN STAY and review current accommodation details directly before booking.',visa:'General information to help you review Korean visa types and preparation requirements.',travel:'The travel guide service is coming soon.',beauty:'Medical Beauty Guidance',bintro:'A general information page where you can review treatments and draft an enquiry. It does not provide or book medical consultations directly.',notice:'⚕️ General guidance only. Confirm suitability, risks and costs directly with a qualified medical professional.',photo:'Before & after',photocopy:'Verified before-and-after photos are not yet available.',price:'Pricing',pricecopy:'Verified prices are not yet available. Confirm actual costs with the clinic.',open:'Prepare an enquiry',choice:'Treatment',message:'Your message',placeholder:'Enter your questions or preferred dates.',copyBtn:'Copy enquiry',copied:'Copied.',privacy:'Please do not enter passport numbers, medical records or other sensitive personal information.',bottom:'This page provides general guidance only. Suitability, risks and costs should be decided with a medical professional.',coming:'Coming soon',treatments:['Aesthetic treatments','Teeth whitening','Eye & nose surgery'],prefix:'JIN STAY enquiry'},
       zh:{eyebrow:'为您的旅程提供指引',title:'细心准备您的<br>首尔之旅',hero:'JIN STAY 面向外国游客的住宿、医美、签证与旅游综合信息平台。',heading:'JIN STAY 服务',sub:'为国际旅行提供指引',services:{stay:'住宿预订指南',beauty:'医疗旅游指南',visa:'一般签证信息指南',travel:'旅游指南'},statuses:{stay:'探索我们的住宿',beauty:'可查看指引',visa:'查看签证信息',travel:'准备中'},stay:'探索 JIN STAY 目前运营的住宿。',visa:'用于了解韩国签证类型及准备事项的一般信息服务。',travel:'旅游指南服务仍在准备中。',beauty:'医疗美容咨询指引',bintro:'您可以在此查看项目并准备咨询内容。本页面不直接提供或预约医疗咨询。',notice:'⚕️仅提供一般指引。适宜性、风险及费用请直接向有资质的医疗人员确认。',photo:'术前术后照片',photocopy:'经核实的术前术后照片暂未提供。',price:'价格参考',pricecopy:'经核实的价格暂未提供，实际费用请向医疗机构确认。',open:'准备咨询内容',choice:'感兴趣的项目',message:'咨询内容',placeholder:'请输入您的问题或希望预约的日期。',copyBtn:'复制咨询内容',copied:'已复制。',privacy:'请勿输入护照号码、医疗记录等敏感个人信息。',bottom:'本页面仅提供一般咨询指引。适宜性、风险及费用应与医疗人员直接确认。',coming:'准备中',treatments:['微整形','牙齿美白','眼鼻整形'],prefix:'JIN STAY咨询'}
     };
-    let lang='ko';
+    const languageKey='jinstay-language';
+    const savedLanguage=localStorage.getItem(languageKey);
+    let lang=['ko','en','zh'].includes(savedLanguage)?savedLanguage:'en';
     const $=id=>document.getElementById(id);
     function render(){
       const d=copy[lang];
@@ -241,7 +239,8 @@
       $('treatmentChoice').innerHTML=d.treatments.map(x=>`<option>${x}</option>`).join('');
     }
     function updateChoice(name){$('treatmentChoice').value=name}
-    document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;render()});
+    document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;localStorage.setItem(languageKey,lang);render()});
+    window.addEventListener('storage',event=>{if(event.key===languageKey&&['ko','en','zh'].includes(event.newValue)){lang=event.newValue;render()}});
     document.querySelectorAll('[data-panel]').forEach(b=>b.onclick=()=>{
       const target=b.dataset.panel;
       for(const id of ['stay','visa','travel'])$(id+'Panel').classList.remove('visible');
@@ -254,6 +253,17 @@
       $(target+'Panel').classList.add('visible');
       $(target+'Panel').scrollIntoView({behavior:'smooth',block:'start'});
     });
+    function openFromHash(){
+      const target=location.hash.slice(1);
+      if(!['beautyPanel','visaPanel','travelPanel'].includes(target)) return;
+      for(const id of ['stay','visa','travel'])$(id+'Panel').classList.remove('visible');
+      $('beautyPanel').classList.remove('visible');
+      if(target==='beautyPanel') $('beautyPanel').classList.add('visible');
+      else $(target.replace('Panel','')+'Panel').classList.add('visible');
+      $(target).scrollIntoView({behavior:'smooth',block:'start'});
+    }
+    window.addEventListener('hashchange',openFromHash);
+    if(location.hash) openFromHash();
     $('openInquiry').onclick=()=>{$('inquiry').classList.toggle('visible')};
     $('copy').onclick=async()=>{
       const d=copy[lang],text=d.prefix+'\n'+d.choice+': '+$('treatmentChoice').value+'\n'+d.message+': '+$('message').value;
