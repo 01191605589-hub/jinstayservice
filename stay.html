@@ -63,19 +63,17 @@
     .lightbox-caption{margin:0;padding:10px 16px;color:white;text-align:center;font-size:13px}
     .primary,.secondary{display:inline-flex;justify-content:center;align-items:center;border-radius:14px;padding:13px 18px;font-weight:800;text-decoration:none}
     .primary{border:0;background:var(--ink);color:white}
-    .booking-primary{width:100%;height:56px;min-height:56px;display:grid!important;grid-template-columns:32px minmax(0,1fr) 24px;align-items:center;gap:8px;padding:8px 12px;background:#143925!important;color:white;text-decoration:none}
-    .booking-primary .booking-symbol{width:28px;height:28px;color:white}
-    .booking-primary .booking-action{min-width:0;color:white;font-size:14px;line-height:1.2;text-align:center;white-space:nowrap}
-    .booking-primary .booking-arrow{color:white;font-size:22px;line-height:1;text-align:right}
-    @media(max-width:390px){.booking-primary{grid-template-columns:26px minmax(0,1fr) 20px;gap:5px;padding:8px 8px}.booking-primary .booking-symbol{width:24px;height:24px}.booking-primary .booking-action{font-size:12px}.booking-primary .booking-arrow{font-size:19px}}
+    .booking-primary,.maps-review-button{position:relative;width:100%;min-height:58px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 46px;text-decoration:none}
+    .booking-primary{background:#143925!important;color:white}
+    .booking-symbol,.maps-g{flex:none;width:28px;height:28px}
+    .booking-action,.maps-label{min-width:0;font-size:17px;font-weight:700;line-height:1.2;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
+    .booking-arrow,.maps-arrow{position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;line-height:1}
+    @media(max-width:860px){.booking-primary{padding-inline:5px}.booking-arrow{display:none}.booking-symbol{width:18px;height:18px}.booking-action{font-size:12px}}
     .secondary{border:1px solid var(--ink);background:white;color:var(--ink)}
     .reviews{margin-top:28px;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:28px}
     .reviews h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;margin:0 0 16px}
-    .maps-review-button{width:100%;height:56px;min-height:56px;display:grid;grid-template-columns:32px minmax(0,1fr) 24px;align-items:center;gap:8px;padding:8px 12px;border:2px solid #9BAE99;border-radius:14px;background:#FFFFFF!important;color:#143925;text-decoration:none}
-    .maps-review-button .maps-g{width:28px;height:28px}
-    .maps-review-button .maps-label{min-width:0;color:#143925;font-size:14px;line-height:1.2;text-align:center;font-weight:800;white-space:nowrap}
-    .maps-review-button .maps-arrow{color:#143925;font-size:22px;line-height:1;text-align:right}
-    @media(max-width:390px){.maps-review-button{grid-template-columns:26px minmax(0,1fr) 20px;gap:5px;padding:8px}.maps-review-button .maps-g{width:24px;height:24px}.maps-review-button .maps-label{font-size:12px}.maps-review-button .maps-arrow{font-size:19px}}
+    .maps-review-button{border:2px solid #9BAE99;border-radius:14px;background:#FFFFFF!important;color:#143925}
+    @media(max-width:480px){.maps-review-button{padding-inline:8px}.maps-arrow{display:none}.maps-g{width:18px;height:18px}.maps-label{font-size:12px}}
     .english-guide{margin-top:28px;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:28px}
     footer{color:var(--muted);font-size:12px;padding-top:36px}
     button:focus-visible,a:focus-visible{outline:3px solid #d1a94d;outline-offset:3px}
