@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8ef">
+  <meta name="description" content="Book JIN STAY Room 101 or 102 in Seoul. Explore accommodation options and verified guest review information.">
+  <link rel="canonical" href="https://jinstayservice.com/stay/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JIN STAY">
+  <meta property="og:title" content="JIN STAY | Seoul Accommodation Booking">
+  <meta property="og:description" content="Book JIN STAY Room 101 or 102 in Seoul.">
+  <meta property="og:url" content="https://jinstayservice.com/stay/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <title>JIN STAY | Seoul Accommodation Booking</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"JIN STAY","url":"https://jinstayservice.com/stay/","areaServed":{"@type":"City","name":"Seoul"}}</script>
+  <style>
+    :root{--ink:#273b35;--muted:#68766f;--cream:#fbf8ef;--paper:#fffefd;--sage:#dfe8dc;--mint:#edf4ec;--yellow:#f5dda1;--pink:#f1cfd1;--line:#e6e2d8;--accent:#496b60}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Pretendard,"Noto Sans KR","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.65}
+    button,a,select{font:inherit}
+    .shell{width:100%;max-width:1080px;margin:auto;padding:22px 28px 48px;overflow:hidden}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.18em;font-size:18px;text-decoration:none;color:var(--ink)}
+    .lang{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px}
+    .lang button{border:0;background:transparent;border-radius:999px;padding:7px 10px;color:var(--muted);font-size:13px}
+    .lang button.active{background:var(--ink);color:white}
+    .hero{padding:20px 0 18px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:800}
+    .eyebrow:before{content:"";width:26px;height:1px;background:var(--accent)}
+    h1,h2,h3{line-height:1.18}
+    h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(34px,5vw,52px);letter-spacing:-.03em;margin:8px 0 10px}
+    .hero p{font-size:17px;color:var(--muted);max-width:720px}
+    .service-heading{display:flex;justify-content:space-between;align-items:end;margin:18px 2px 16px}
+    .service-heading h2{font-family:Georgia,"Times New Roman",serif;font-size:28px;margin:0}
+    .service-heading span{color:var(--muted);font-size:13px}
+    .services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .service-card{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--paper);min-height:92px;padding:10px 14px;text-align:left;color:var(--ink);overflow:hidden;text-decoration:none}
+    .service-card.active{background:var(--mint)}
+    .service-card.current{background:var(--sage)}
+    .service-card .icon{float:left;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--yellow);font-size:18px;margin:0 10px 0 0}
+    .service-card:nth-child(2) .icon{background:var(--pink)}
+    .service-card strong{display:block;font-family:Georgia,"Times New Roman",serif;font-size:19px;letter-spacing:.08em}
+    .service-card .local-name{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+    .rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:16px}
+    .room-card{min-width:0;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:22px}
+    .room-card h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;margin:0 0 6px}
+    .room-card>.lead{color:var(--muted);margin:0 0 18px}
+    .main-photo-slot{position:relative;width:100%;aspect-ratio:16/10;border:1px dashed #bfc8bf;border-radius:16px;background:var(--mint);display:grid;place-items:center;text-align:center;padding:12px;color:var(--muted);font-size:13px;margin-bottom:8px;overflow:hidden}
+    .detail-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px}
+    .gallery-slot{position:relative;min-width:0;aspect-ratio:4/3;border:1px dashed #bfc8bf;border-radius:14px;background:var(--mint);display:grid;place-items:center;text-align:center;padding:8px;color:var(--muted);font-size:12px;overflow:hidden}
+    .photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .photo-placeholder{position:relative;z-index:1}
+    .photo-frame img:not([hidden])+.photo-placeholder{display:none}
+    .photo-button{border:0;padding:0;width:100%;height:100%;background:transparent;cursor:zoom-in}
+    .photo-button img{display:block}
+    .lightbox{width:min(92vw,1000px);max-width:none;border:0;border-radius:20px;padding:0;background:var(--ink);box-shadow:0 24px 80px rgba(39,59,53,.35)}
+    .lightbox::backdrop{background:rgba(39,59,53,.78)}
+    .lightbox figure{margin:0;position:relative}
+    .lightbox img{display:block;width:100%;max-height:82vh;object-fit:contain}
+    .lightbox-close{position:absolute;right:12px;top:12px;width:40px;height:40px;border:0;border-radius:50%;background:var(--paper);color:var(--ink);font-size:24px;line-height:1}
+    .lightbox-caption{margin:0;padding:10px 16px;color:white;text-align:center;font-size:13px}
+    .primary,.secondary{display:inline-flex;justify-content:center;align-items:center;border-radius:14px;padding:13px 18px;font-weight:800;text-decoration:none}
+    .primary{border:0;background:var(--ink);color:white}
+    .booking-primary{width:100%;height:58px;min-height:58px;flex-direction:column;gap:2px}
+    .booking-brand{font-family:Arial,sans-serif;font-size:12px;font-weight:800;letter-spacing:.02em}
+    .booking-action{font-size:14px}
+    .secondary{border:1px solid var(--ink);background:white;color:var(--ink)}
+    .reviews{margin-top:28px;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:28px}
+    .reviews h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;margin:0 0 8px}
+    .review-placeholder{border-radius:16px;background:var(--mint);padding:18px;color:var(--muted);margin:16px 0}
+    .english-guide{margin-top:28px;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:28px}
+    footer{color:var(--muted);font-size:12px;padding-top:36px}
+    button:focus-visible,a:focus-visible{outline:3px solid #d1a94d;outline-offset:3px}
+    @media(max-width:800px){.shell{padding:18px 16px 36px}.hero{padding:14px 0 12px}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.rooms{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h1{font-size:34px}.detail-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.room-card{padding:14px}}
+    @media(max-width:390px){.brand{font-size:15px}.lang button{padding:6px 8px}.services{gap:8px}.service-card{min-height:92px;padding:10px}.detail-gallery{gap:6px}.gallery-slot{font-size:11px}.room-card{padding:10px}h1{font-size:32px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="../" aria-label="JIN STAY home">JIN STAY</a>
+      <nav class="lang" aria-label="Language">
+        <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+        <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+        <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+      </nav>
+    </header>
+    <main>
+      <div class="service-heading">
+        <h2 id="menuHeading">진스테이 서비스</h2>
+        <span id="menuSubheading">외국인 여행 준비를 위한 안내</span>
+      </div>
+      <nav class="services" aria-label="Services">
+        <a class="service-card current" href="../stay.html"><span class="icon" aria-hidden="true">⌂</span><strong>STAY</strong><span class="local-name" id="stayName">숙박 예약 안내</span></a>
+        <a class="service-card active" href="../index.html#beautyPanel"><span class="icon" aria-hidden="true">✿</span><strong>BEAUTY</strong><span class="local-name" id="beautyName">의료관광 안내</span></a>
+      </nav>
+
+      <section class="hero">
+        <span class="eyebrow" id="eyebrow">FOR YOUR JOURNEY</span>
+        <h1 id="heroTitle">JIN STAY Accommodation</h1>
+        <p id="heroCopy">Review JIN STAY room options and continue to the official Airbnb booking page.</p>
+      </section>
+
+      <section class="rooms" aria-label="Rooms">
+        <article class="room-card">
+          <h2 id="room101Title">JIN STAY 101호</h2>
+          <div class="main-photo-slot photo-frame" data-room101-main>
+            <button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 101 representative photo">
+              <img src="../images/101/main.webp" alt="JIN STAY Room 101 representative photo" loading="eager" fetchpriority="high" decoding="async" hidden>
+            </button>
+            <span class="photo-placeholder" data-photo-placeholder>Room 101 representative photo</span>
+          </div>
+          <a class="primary booking-primary" href="https://www.airbnb.com/rooms/1340392648933400926" target="_blank" rel="noopener noreferrer" id="room101Button"><span class="booking-brand">Airbnb</span><span class="booking-action" data-booking-action>101호 예약하기 · Book on Airbnb</span></a>
+          <div class="detail-gallery" aria-label="Room 101 detail photo gallery" style="margin-top:8px">
+            <div class="gallery-slot photo-frame" data-room101-photo="bedroom1"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 101 bedroom 1 photo"><img src="../images/101/bedroom1.webp" alt="JIN STAY Room 101 bedroom 1 photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 101 bedroom 1 photo</span></div>
+            <div class="gallery-slot photo-frame" data-room101-photo="bedroom2"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 101 bedroom 2 photo"><img src="../images/101/bedroom2.webp" alt="JIN STAY Room 101 bedroom 2 photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 101 bedroom 2 photo</span></div>
+            <div class="gallery-slot photo-frame" data-room101-photo="amenities"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 101 amenities photo"><img src="../images/101/amenities.webp" alt="JIN STAY Room 101 amenities photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 101 amenities photo</span></div>
+            <div class="gallery-slot photo-frame" data-room101-photo="adapters"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 101 adapters photo"><img src="../images/101/adapters.webp" alt="JIN STAY Room 101 adapters photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 101 adapters photo</span></div>
+          </div>
+        </article>
+        <article class="room-card">
+          <h2 id="room102Title">JIN STAY 102호</h2>
+          <div class="main-photo-slot photo-frame" data-room102-main>
+            <button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 102 representative photo"><img src="../images/102/kitchen2.webp" alt="JIN STAY Room 102 representative photo" loading="eager" fetchpriority="high" decoding="async" hidden></button>
+            <span class="photo-placeholder" data-photo-placeholder>Room 102 representative photo</span>
+          </div>
+          <a class="primary booking-primary" href="https://www.airbnb.com/rooms/1355706693740204116" target="_blank" rel="noopener noreferrer" id="room102Button"><span class="booking-brand">Airbnb</span><span class="booking-action" data-booking-action>102호 예약하기 · Book on Airbnb</span></a>
+          <div class="detail-gallery" aria-label="Room 102 detail photo gallery" style="margin-top:8px">
+            <div class="gallery-slot photo-frame" data-room102-photo="main"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 102 bedroom photo"><img src="../images/102/main.webp" alt="JIN STAY Room 102 bedroom photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 102 bedroom photo</span></div>
+            <div class="gallery-slot photo-frame" data-room102-photo="room"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 102 room photo"><img src="../images/102/room.webp" alt="JIN STAY Room 102 room photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 102 room photo</span></div>
+            <div class="gallery-slot photo-frame" data-room102-photo="bedroom-angle"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 102 bedroom angle photo"><img src="../images/102/bedroom-angle.webp" alt="JIN STAY Room 102 bedroom angle photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 102 bedroom angle photo</span></div>
+            <div class="gallery-slot photo-frame" data-room102-photo="bedroom-detail"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 102 bedroom detail photo"><img src="../images/102/bedroom-detail.webp" alt="JIN STAY Room 102 bedroom detail photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 102 bedroom detail photo</span></div>
+            <div class="gallery-slot photo-frame" data-room102-photo="kitchen"><button class="photo-button" type="button" data-lightbox aria-label="JIN STAY Room 102 kitchen photo"><img src="../images/102/kitchen.webp" alt="JIN STAY Room 102 kitchen photo" loading="lazy" decoding="async" hidden></button><span class="photo-placeholder">Room 102 kitchen photo</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="reviews" aria-labelledby="reviewHeading">
+        <h2 id="reviewHeading">고객 후기</h2>
+        <div class="review-placeholder" id="reviewPlaceholder">실제 고객 후기가 확인되기 전까지 임의의 후기는 표시하지 않습니다.</div>
+        <a class="secondary" href="https://maps.app.goo.gl/Lzu7rXMd6zJL8yff9" target="_blank" rel="noopener noreferrer" id="mapButton">구글맵에서 후기 확인하기</a>
+      </section>
+
+      <section class="english-guide" lang="en">
+        <h2>JIN STAY Accommodation in Seoul</h2>
+        <p>Review Room 101 and Room 102, then continue to the official Airbnb listing for current availability and booking details.</p>
+      </section>
+    </main>
+    <footer id="footerNotice">객실 사진과 실제 고객 후기는 확인된 내용만 추가됩니다.</footer>
+  </div>
+  <dialog class="lightbox" id="imageLightbox" aria-labelledby="lightboxCaption">
+    <figure>
+      <button class="lightbox-close" type="button" aria-label="Close image">×</button>
+      <img id="lightboxImage" src="" alt="">
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+  </dialog>
+  <script>
+    const text={
+      ko:{eyebrow:'여행을 위한 안내',title:'진 스테이 숙소 예약',copy:'101호와 102호 객실을 확인하고 공식 Airbnb 예약 페이지로 이동하세요.',room101Title:'JIN STAY 101호',room102Title:'JIN STAY 102호',menu:'진스테이 서비스',sub:'외국인 여행 준비를 위한 안내',stay:'숙박 예약 안내',beauty:'의료관광 안내',review:'고객 후기',placeholder:'실제 고객 후기가 확인되기 전까지 임의의 후기는 표시하지 않습니다.',map:'구글맵에서 후기 확인하기',book101:'101호 예약하기 · Book on Airbnb',book102:'102호 예약하기 · Book on Airbnb',footer:'객실 사진과 실제 고객 후기는 확인된 내용만 추가됩니다.',photos:'실제 숙소 사진 준비 중',main101:'101호 대표 사진 준비 중',main102:'102호 대표 사진 준비 중',imageMain:'진 스테이 {room}호 대표 사진',imageRoom:'진 스테이 {room}호 객실 사진',imageKitchen:'진 스테이 {room}호 주방 사진',imageBathroom:'진 스테이 {room}호 욕실 사진',room101Main:'진 스테이 101호 대표 사진',room101Bedroom1:'진 스테이 101호 침실 1 사진',room101Bedroom2:'진 스테이 101호 침실 2 사진',room101Amenities:'진 스테이 101호 편의시설 사진',room101Adapters:'진 스테이 101호 어댑터 사진',room102Main:'진 스테이 102호 대표 사진',room102Room:'진 스테이 102호 객실 사진',room102BedroomAngle:'진 스테이 102호 침실 각도 사진',room102BedroomDetail:'진 스테이 102호 침실 상세 사진',room102Kitchen:'진 스테이 102호 주방 사진',room102BedroomMain:'진 스테이 102호 침실 대표 사진'},
+      en:{eyebrow:'FOR YOUR JOURNEY',title:'JIN STAY Accommodation',copy:'Review JIN STAY Rooms 101 and 102, then continue to the official Airbnb booking page.',room101Title:'JIN STAY Room 101',room102Title:'JIN STAY Room 102',menu:'JIN STAY Services',sub:'Guidance for international travel preparation',stay:'Accommodation',beauty:'Medical tourism',review:'Guest reviews',placeholder:'No reviews are shown until verified guest reviews are available.',map:'View reviews on Google Maps',book101:'Book Room 101 · Book on Airbnb',book102:'Book Room 102 · Book on Airbnb',footer:'Room photos and guest reviews will only be added after verification.',photos:'Room photos coming soon',main101:'Room 101 representative photo coming soon',main102:'Room 102 representative photo coming soon',imageMain:'JIN STAY Room {room} representative photo',imageRoom:'JIN STAY Room {room} room photo',imageKitchen:'JIN STAY Room {room} kitchen photo',imageBathroom:'JIN STAY Room {room} bathroom photo',room101Main:'JIN STAY Room 101 representative photo',room101Bedroom1:'JIN STAY Room 101 bedroom 1 photo',room101Bedroom2:'JIN STAY Room 101 bedroom 2 photo',room101Amenities:'JIN STAY Room 101 amenities photo',room101Adapters:'JIN STAY Room 101 adapters photo',room102Main:'JIN STAY Room 102 representative photo',room102Room:'JIN STAY Room 102 room photo',room102BedroomAngle:'JIN STAY Room 102 bedroom angle photo',room102BedroomDetail:'JIN STAY Room 102 bedroom detail photo',room102Kitchen:'JIN STAY Room 102 kitchen photo',room102BedroomMain:'JIN STAY Room 102 bedroom photo'},
+      zh:{eyebrow:'为您的旅程提供指引',title:'JIN STAY住宿预订',copy:'查看101号房和102号房，然后进入官方Airbnb预订页面。',room101Title:'JIN STAY 101号房',room102Title:'JIN STAY 102号房',menu:'JIN STAY服务',sub:'为国际旅行提供指引',stay:'住宿预订指南',beauty:'医疗旅游指南',review:'客户评价',placeholder:'在核实到真实客户评价前，不会展示任何评价。',map:'在Google地图查看评价',book101:'预订101号房 · Book on Airbnb',book102:'预订102号房 · Book on Airbnb',footer:'房间照片和真实客户评价仅在核实后添加。',photos:'实际房间照片准备中',main101:'101号房代表照片准备中',main102:'102号房代表照片准备中',imageMain:'JIN STAY {room}号房代表照片',imageRoom:'JIN STAY {room}号房客房照片',imageKitchen:'JIN STAY {room}号房厨房照片',imageBathroom:'JIN STAY {room}号房浴室照片',room101Main:'JIN STAY 101号房代表照片',room101Bedroom1:'JIN STAY 101号房卧室1照片',room101Bedroom2:'JIN STAY 101号房卧室2照片',room101Amenities:'JIN STAY 101号房便利设施照片',room101Adapters:'JIN STAY 101号房转换器照片',room102Main:'JIN STAY 102号房代表照片',room102Room:'JIN STAY 102号房客房照片',room102BedroomAngle:'JIN STAY 102号房卧室角度照片',room102BedroomDetail:'JIN STAY 102号房卧室细节照片',room102Kitchen:'JIN STAY 102号房厨房照片',room102BedroomMain:'JIN STAY 102号房卧室照片'}
+    };
+    const languageKey='jinstay-language';
+    const savedLanguage=localStorage.getItem(languageKey);
+    let lang=['ko','en','zh'].includes(savedLanguage)?savedLanguage:'en';
+    const $=id=>document.getElementById(id);
+    function render(){
+      const d=text[lang];
+      document.documentElement.lang=lang==='zh'?'zh-Hans':lang;
+      $('eyebrow').textContent=d.eyebrow;$('heroTitle').textContent=d.title;$('heroCopy').textContent=d.copy;$('menuHeading').textContent=d.menu;$('menuSubheading').textContent=d.sub;
+      $('stayName').textContent=d.stay;$('beautyName').textContent=d.beauty;
+      $('room101Title').textContent=d.room101Title;$('room102Title').textContent=d.room102Title;$('reviewHeading').textContent=d.review;$('reviewPlaceholder').textContent=d.placeholder;$('mapButton').textContent=d.map;$('footerNotice').textContent=d.footer;
+      $('room101Button').querySelector('[data-booking-action]').textContent=d.book101;
+      $('room102Button').querySelector('[data-booking-action]').textContent=d.book102;
+      document.querySelectorAll('[data-detail-photo-slot]').forEach(slot=>{
+        const placeholder=slot.querySelector('.photo-placeholder');
+        if(placeholder) placeholder.textContent=d.photos;
+      });
+      document.querySelectorAll('[data-photo-placeholder]').forEach((slot,index)=>slot.textContent=index===0?d.main101:d.main102);
+      const room101Main=document.querySelector('[data-room101-main] img');
+      if(room101Main){room101Main.alt=d.room101Main;room101Main.closest('[data-lightbox]').setAttribute('aria-label',d.room101Main)}
+      const room101Alt={bedroom1:d.room101Bedroom1,bedroom2:d.room101Bedroom2,amenities:d.room101Amenities,adapters:d.room101Adapters};
+      document.querySelectorAll('[data-room101-photo]').forEach(slot=>{
+        const key=slot.dataset.room101Photo,img=slot.querySelector('img'),placeholder=slot.querySelector('.photo-placeholder');
+        img.alt=room101Alt[key];img.closest('[data-lightbox]').setAttribute('aria-label',room101Alt[key]);placeholder.textContent=room101Alt[key];
+      });
+      const room102Main=document.querySelector('[data-room102-main] img');
+      if(room102Main){room102Main.alt=d.room102Main;room102Main.closest('[data-lightbox]').setAttribute('aria-label',d.room102Main)}
+      const room102Alt={main:d.room102BedroomMain,room:d.room102Room,'bedroom-angle':d.room102BedroomAngle,'bedroom-detail':d.room102BedroomDetail,kitchen:d.room102Kitchen};
+      document.querySelectorAll('[data-room102-photo]').forEach(slot=>{
+        const key=slot.dataset.room102Photo,img=slot.querySelector('img'),placeholder=slot.querySelector('.photo-placeholder');
+        img.alt=room102Alt[key];img.closest('[data-lightbox]').setAttribute('aria-label',room102Alt[key]);placeholder.textContent=room102Alt[key];
+      });
+      document.querySelectorAll('[data-lang]').forEach(b=>{const active=b.dataset.lang===lang;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
+      const seo={ko:['JIN STAY 숙소 예약 | 서울 101호·102호','서울 JIN STAY 101호와 102호 숙소 예약 안내를 확인하세요.'],en:['JIN STAY | Seoul Accommodation Booking','Book JIN STAY Room 101 or 102 in Seoul and review verified guest review information.'],zh:['JIN STAY首尔住宿预订','查看首尔JIN STAY 101号房和102号房及官方预订链接。']}[lang];
+      document.title=seo[0];
+      document.querySelector('meta[name="description"]').content=seo[1];
+      document.querySelector('meta[property="og:title"]').content=seo[0];
+      document.querySelector('meta[property="og:description"]').content=seo[1];
+    }
+    document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;localStorage.setItem(languageKey,lang);render()}));
+    window.addEventListener('storage',event=>{if(event.key===languageKey&&['ko','en','zh'].includes(event.newValue)){lang=event.newValue;render()}});
+    document.querySelectorAll('.photo-frame img').forEach(img=>{
+      const reveal=()=>{img.hidden=false;const frame=img.closest('.photo-frame');const placeholder=frame.querySelector('.photo-placeholder');if(placeholder) placeholder.hidden=true};
+      img.addEventListener('load',reveal);
+      img.addEventListener('error',()=>img.hidden=true);
+      if(img.complete && img.naturalWidth>0) reveal();
+    });
+    const lightbox=$('imageLightbox'),lightboxImage=$('lightboxImage'),lightboxCaption=$('lightboxCaption');
+    document.querySelectorAll('[data-room101-main] [data-lightbox], [data-room101-photo] [data-lightbox], [data-room102-main] [data-lightbox], [data-room102-photo] [data-lightbox]').forEach(button=>button.addEventListener('click',()=>{
+      const img=button.querySelector('img');if(!img.naturalWidth)return;
+      lightboxImage.src=img.currentSrc||img.src;lightboxImage.alt=img.alt;lightboxCaption.textContent=img.alt;
+      if(typeof lightbox.showModal==='function')lightbox.showModal();
+    }));
+    lightbox.querySelector('.lightbox-close').addEventListener('click',()=>lightbox.close());
+    lightbox.addEventListener('click',event=>{if(event.target===lightbox)lightbox.close()});
+    render();
+  </script>
+</body>
+</html>
