@@ -63,20 +63,18 @@
     .lightbox-caption{margin:0;padding:10px 16px;color:white;text-align:center;font-size:13px}
     .primary,.secondary{display:inline-flex;justify-content:center;align-items:center;border-radius:14px;padding:13px 18px;font-weight:800;text-decoration:none}
     .primary{border:0;background:var(--ink);color:white}
-    .booking-primary{width:100%;height:56px;min-height:56px;display:grid!important;grid-template-columns:32px minmax(0,1fr) 24px;align-items:center;gap:8px;padding:8px 12px;background:#143925!important;color:white;text-decoration:none}
-    .booking-primary .booking-symbol{width:28px;height:28px;color:white}
-    .booking-primary .booking-action{min-width:0;color:white;font-size:14px;line-height:1.2;text-align:center;white-space:nowrap}
-    .booking-primary .booking-arrow{color:white;font-size:22px;line-height:1;text-align:right}
-    @media(max-width:390px){.booking-primary{grid-template-columns:26px minmax(0,1fr) 20px;gap:5px;padding:8px 8px}.booking-primary .booking-symbol{width:24px;height:24px}.booking-primary .booking-action{font-size:12px}.booking-primary .booking-arrow{font-size:19px}}
+    .booking-primary,.maps-review-button{position:relative;width:100%;min-height:58px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 46px;text-decoration:none}
+    .booking-primary{background:#143925!important;color:white}
+    .booking-symbol,.maps-g{flex:none;width:28px;height:28px}
+    .booking-action,.maps-label{min-width:0;font-size:17px;font-weight:700;line-height:1.2;text-align:center;text-wrap:balance;overflow-wrap:anywhere}
+    .booking-arrow,.maps-arrow{position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;line-height:1}
+    @media(max-width:860px){.booking-primary{padding-inline:5px}.booking-arrow{display:none}.booking-symbol{width:18px;height:18px}.booking-action{font-size:12px}}
     .secondary{border:1px solid var(--ink);background:white;color:var(--ink)}
     .beauty-panel{display:none;margin-top:20px;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:28px}.beauty-panel.visible{display:block}.beauty-panel h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;margin:0 0 8px}.beauty-panel .panel-intro{color:var(--muted);max-width:720px}.notice{display:flex;gap:10px;border-radius:16px;background:#fff8df;padding:13px 15px;font-size:13px;margin:18px 0}.treatment-tabs{display:flex;gap:8px;overflow:auto;padding:2px 0 14px}.treatment-tabs button{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:999px;padding:9px 13px}.treatment-tabs button.active{background:var(--ink);color:white}.treatment-detail{display:grid;grid-template-columns:1fr 1fr;gap:16px}.treatment-detail section{border-radius:18px;background:var(--mint);padding:18px}.treatment-detail h3{margin:0 0 8px;font-size:16px}.treatment-detail p{margin:0;color:var(--muted);font-size:14px}.beauty-panel .primary{border:0;border-radius:14px;background:var(--ink);color:white;padding:13px 18px;font-weight:800}.inquiry{display:none;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}.inquiry.visible{display:block}.form-grid{display:grid;grid-template-columns:220px 1fr;gap:12px}.beauty-panel label{display:block;font-size:13px;font-weight:800;margin-bottom:5px}.beauty-panel select,.beauty-panel textarea{width:100%;border:1px solid #cfcfc5;border-radius:12px;background:white;padding:11px;color:var(--ink)}.beauty-panel textarea{resize:vertical}.copy-row{display:flex;align-items:center;gap:12px;margin-top:12px}.privacy{font-size:12px;color:var(--muted)}
     .reviews{margin-top:28px;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:28px}
     .reviews h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;margin:0 0 8px}
-    .maps-review-button{width:100%;height:56px;min-height:56px;display:grid;grid-template-columns:32px minmax(0,1fr) 24px;align-items:center;gap:8px;padding:8px 12px;border:2px solid #9BAE99;border-radius:14px;background:#FFFFFF!important;color:#143925;text-decoration:none}
-    .maps-review-button .maps-g{width:28px;height:28px}
-    .maps-review-button .maps-label{min-width:0;color:#143925;font-size:14px;line-height:1.2;text-align:center;font-weight:800;white-space:nowrap}
-    .maps-review-button .maps-arrow{color:#143925;font-size:22px;line-height:1;text-align:right}
-    @media(max-width:390px){.maps-review-button{grid-template-columns:26px minmax(0,1fr) 20px;gap:5px;padding:8px}.maps-review-button .maps-g{width:24px;height:24px}.maps-review-button .maps-label{font-size:12px}.maps-review-button .maps-arrow{font-size:19px}}
+    .maps-review-button{border:2px solid #9BAE99;border-radius:14px;background:#FFFFFF!important;color:#143925}
+    @media(max-width:480px){.maps-review-button{padding-inline:8px}.maps-arrow{display:none}.maps-g{width:18px;height:18px}.maps-label{font-size:12px}}
     .english-guide{margin-top:28px;border:1px solid var(--line);border-radius:26px;background:var(--paper);padding:28px}
     footer{color:var(--muted);font-size:12px;padding-top:36px}
     button:focus-visible,a:focus-visible{outline:3px solid #d1a94d;outline-offset:3px}
